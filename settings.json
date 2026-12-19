@@ -5,10 +5,7 @@
     "password": "",
     "type": "offline"
   },
-  "server": {
-    "ip": "schoolsmphardcore31.aternos.me",
-    "port": 12312,
-    "version": "",
+  "server": {"",
     "try-spectator": false
   },
   "position": {
